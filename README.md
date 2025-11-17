@@ -16,6 +16,7 @@ I'm an aspiring engineer who hopes to contribute to society by turning curiosity
 
 ### 📊 GitHub Stats
 <p align="left"> 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maixp089&layout=compact&theme=radical" height="180em" />
-  <img src="https://github-readme-stats.vercel.app/api?username=maixp089&show_icons=true&theme=radical" height="180em" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maixp089&layout=compact&theme=radical&cache_seconds=0" height="180em" />
+  <img src="https://github-readme-stats.vercel.app/api?username=maixp089&show_icons=true&theme=radical&cache_seconds=0" height="180em" />
+
 </p>
